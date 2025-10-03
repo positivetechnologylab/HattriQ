@@ -1,0 +1,1 @@
+{"dataset": "Fashion", "classes": [5, 8], "num_qubits": 10, "measured_qubit": 5, "num_layers": 10, "encoding_scaler": "overflow", "encoding_order": "C", "activation": "tanh"}

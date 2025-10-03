@@ -1,0 +1,1 @@
+{"dataset": "MNIST", "classes": [1, 7], "num_qubits": 10, "num_layers": 12, "measured_qubit": 5, "encoding_scaler": "overflow", "encoding_order": "C", "activation": "tanh"}
